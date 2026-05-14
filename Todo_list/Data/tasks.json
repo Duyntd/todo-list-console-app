@@ -1,0 +1,44 @@
+[
+  {
+    "Id": 1,
+    "Title": "lau giay",
+    "IsCompleted": true,
+    "Priority": 2,
+    "DueDate": "0001-01-01T00:00:00"
+  },
+  {
+    "Id": 2,
+    "Title": "Di nhay",
+    "IsCompleted": true,
+    "Priority": 3,
+    "DueDate": "0001-01-01T00:00:00"
+  },
+  {
+    "Id": 3,
+    "Title": "DI choi",
+    "IsCompleted": true,
+    "Priority": 1,
+    "DueDate": "0001-01-01T00:00:00"
+  },
+  {
+    "Id": 4,
+    "Title": "Di choi lan 3",
+    "IsCompleted": true,
+    "Priority": 3,
+    "DueDate": "2026-05-14T00:00:00"
+  },
+  {
+    "Id": 5,
+    "Title": "Di choi bar",
+    "IsCompleted": true,
+    "Priority": 3,
+    "DueDate": "2026-05-20T00:00:00"
+  },
+  {
+    "Id": 6,
+    "Title": "Hoc C#",
+    "IsCompleted": false,
+    "Priority": 2,
+    "DueDate": "2026-05-20T00:00:00"
+  }
+]
